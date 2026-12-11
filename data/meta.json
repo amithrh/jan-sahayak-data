@@ -1,0 +1,17 @@
+{
+ "snapshotDate": "2026-12-12",
+ "fetchedFrom": "NHA Hospital Engagement Module (hem.nha.gov.in)",
+ "fetchStartedAt": "2026-12-11T20:30:05.719Z",
+ "fetchFinishedAt": "2026-12-11T21:08:39.470Z",
+ "hospitals": 39840,
+ "locatedHospitals": 38351,
+ "nhaReportedTotal": 41003,
+ "pincodes": 19334,
+ "pincodeSources": {
+  "indiapost": "India Post All India Pincode directory with latitude and longitude (data.gov.in OGD)",
+  "geonames": "GeoNames postal codes (https://download.geonames.org/export/zip/), CC-BY 4.0; fills PINs without India Post coordinates"
+ },
+ "pincodesBuiltAt": "2026-09-27T12:20:39.146Z",
+ "tileDegrees": 0.5,
+ "builtAt": "2026-12-11T21:08:39.944Z"
+}
